@@ -1,0 +1,668 @@
+{
+  "participants": [
+    {
+      "id": "zac",
+      "name": "zac",
+      "oddsDraftPicks": [
+        "justin-rose",
+        "tommy-fleetwood",
+        "matt-fitzpatrick",
+        "cameron-young",
+        "jordan-spieth"
+      ],
+      "longshotAssignments": [
+        "mason-howell",
+        "sam-burns"
+      ],
+      "propBetAnswers": {
+        "q1": false,
+        "q2": false,
+        "q3": false,
+        "q4": false,
+        "q5": true
+      }
+    },
+    {
+      "id": "george-hill",
+      "name": "george hill",
+      "oddsDraftPicks": [
+        "scottie-scheffler",
+        "matt-fitzpatrick",
+        "tommy-fleetwood",
+        "shane-lowry",
+        "tyrrell-hatton"
+      ],
+      "longshotAssignments": [
+        "matt-mccarty",
+        "cameron-smith"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": true
+      }
+    },
+    {
+      "id": "richard-england",
+      "name": "richard england",
+      "oddsDraftPicks": [
+        "rory-mcilroy",
+        "matt-fitzpatrick",
+        "justin-rose",
+        "collin-morikawa",
+        "nicolai-hojgaard"
+      ],
+      "longshotAssignments": [
+        "andrew-novak",
+        "jake-knapp"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": true,
+        "q5": true
+      }
+    },
+    {
+      "id": "rob-markwell",
+      "name": "Rob Markwell",
+      "oddsDraftPicks": [
+        "ludvig-aberg",
+        "hideki-matsuyama",
+        "min-woo-lee",
+        "fifa-laopakdee",
+        "si-woo-kim"
+      ],
+      "longshotAssignments": [
+        "ben-griffin",
+        "adam-scott"
+      ],
+      "propBetAnswers": {
+        "q1": false,
+        "q2": false,
+        "q3": true,
+        "q4": true,
+        "q5": false
+      }
+    },
+    {
+      "id": "matt-taylor",
+      "name": "matt taylor",
+      "oddsDraftPicks": [
+        "rory-mcilroy",
+        "justin-rose",
+        "tommy-fleetwood",
+        "akshay-bhatia",
+        "jacob-bridgeman"
+      ],
+      "longshotAssignments": [
+        "rasmus-neergaard-petersen",
+        "michael-brennan"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": true
+      }
+    },
+    {
+      "id": "jayne-england",
+      "name": "jayne england",
+      "oddsDraftPicks": [
+        "bryson-dechambeau",
+        "matt-fitzpatrick",
+        "tommy-fleetwood",
+        "patrick-reed",
+        "brooks-koepka"
+      ],
+      "longshotAssignments": [
+        "fifa-laopakdee",
+        "mateo-pulcini"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": true,
+        "q3": true,
+        "q4": true,
+        "q5": false
+      }
+    },
+    {
+      "id": "alistair-maclenan",
+      "name": "Alistair Maclenan",
+      "oddsDraftPicks": [
+        "bryson-dechambeau",
+        "matt-fitzpatrick",
+        "nicolai-hojgaard",
+        "jj-spaun",
+        "jacob-bridgeman"
+      ],
+      "longshotAssignments": [
+        "alex-noren",
+        "ryan-gerard"
+      ],
+      "propBetAnswers": {
+        "q1": false,
+        "q2": false,
+        "q3": true,
+        "q4": true,
+        "q5": true
+      }
+    },
+    {
+      "id": "billy-gordon",
+      "name": "billy gordon",
+      "oddsDraftPicks": [
+        "bryson-dechambeau",
+        "cameron-young",
+        "brooks-koepka",
+        "justin-thomas",
+        "corey-conners"
+      ],
+      "longshotAssignments": [
+        "bubba-watson",
+        "brian-harman"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": false
+      }
+    },
+    {
+      "id": "jamie-gray",
+      "name": "jamie gray",
+      "oddsDraftPicks": [
+        "ludvig-aberg",
+        "matt-fitzpatrick",
+        "cameron-young",
+        "collin-morikawa",
+        "chris-gotterup"
+      ],
+      "longshotAssignments": [
+        "jose-maria-olazabal",
+        "daniel-berger"
+      ],
+      "propBetAnswers": {
+        "q1": false,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": true
+      }
+    },
+    {
+      "id": "toby-reinicke",
+      "name": "Toby Reinicke",
+      "oddsDraftPicks": [
+        "ludvig-aberg",
+        "viktor-hovland",
+        "nicolai-hojgaard",
+        "jake-knapp",
+        "jordan-spieth"
+      ],
+      "longshotAssignments": [
+        "marco-penge",
+        "jason-day"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": true,
+        "q5": true
+      }
+    },
+    {
+      "id": "geary",
+      "name": "Geary",
+      "oddsDraftPicks": [
+        "bryson-dechambeau",
+        "si-woo-kim",
+        "jordan-spieth",
+        "patrick-cantlay",
+        "justin-thomas"
+      ],
+      "longshotAssignments": [
+        "vijay-singh",
+        "harry-hall"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": false
+      }
+    },
+    {
+      "id": "james-burriss",
+      "name": "James Burriss",
+      "oddsDraftPicks": [
+        "jordan-spieth",
+        "si-woo-kim",
+        "patrick-reed",
+        "jake-knapp",
+        "akshay-bhatia"
+      ],
+      "longshotAssignments": [
+        "justin-thomas",
+        "sungjae-im"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": true,
+        "q5": true
+      }
+    },
+    {
+      "id": "greg",
+      "name": "Greg",
+      "oddsDraftPicks": [
+        "ludvig-aberg",
+        "jon-rahm",
+        "nicolai-hojgaard",
+        "akshay-bhatia",
+        "marco-penge"
+      ],
+      "longshotAssignments": [
+        "sergio-garcia",
+        "maverick-mcnealy"
+      ],
+      "propBetAnswers": {
+        "q1": false,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": true
+      }
+    },
+    {
+      "id": "james-harrison",
+      "name": "James Harrison",
+      "oddsDraftPicks": [
+        "bryson-dechambeau",
+        "justin-rose",
+        "patrick-reed",
+        "chris-gotterup",
+        "jake-knapp"
+      ],
+      "longshotAssignments": [
+        "haotong-li",
+        "nick-taylor"
+      ],
+      "propBetAnswers": {
+        "q1": false,
+        "q2": false,
+        "q3": false,
+        "q4": true,
+        "q5": true
+      }
+    },
+    {
+      "id": "ross-mcnaughton",
+      "name": "Ross McNaughton",
+      "oddsDraftPicks": [
+        "justin-rose",
+        "bryson-dechambeau",
+        "shane-lowry",
+        "nicolai-hojgaard",
+        "tommy-fleetwood"
+      ],
+      "longshotAssignments": [
+        "mike-weir",
+        "naoyuki-kataoka"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": true
+      }
+    },
+    {
+      "id": "megan-robinson",
+      "name": "Megan Robinson",
+      "oddsDraftPicks": [
+        "scottie-scheffler",
+        "min-woo-lee",
+        "viktor-hovland",
+        "russell-henley",
+        "jordan-spieth"
+      ],
+      "longshotAssignments": [
+        "chris-gotterup",
+        "danny-willett"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": true,
+        "q3": true,
+        "q4": true,
+        "q5": true
+      }
+    },
+    {
+      "id": "chris-taylor",
+      "name": "Chris Taylor",
+      "oddsDraftPicks": [
+        "bryson-dechambeau",
+        "matt-fitzpatrick",
+        "cameron-young",
+        "patrick-reed",
+        "jordan-spieth"
+      ],
+      "longshotAssignments": [
+        "nicolai-hojgaard",
+        "si-woo-kim"
+      ],
+      "propBetAnswers": {
+        "q1": true,
+        "q2": false,
+        "q3": true,
+        "q4": false,
+        "q5": false
+      }
+    }
+  ],
+  "tournament": {
+    "phase": "complete",
+    "year": 2026,
+    "golferResults": {
+      "rory-mcilroy": { "golferId": "rory-mcilroy", "finishPosition": 1, "finishCategory": "winner", "madeCut": true },
+      "patrick-reed": { "golferId": "patrick-reed", "finishPosition": 12, "finishCategory": "made_cut", "madeCut": true },
+      "sam-burns": { "golferId": "sam-burns", "finishPosition": 7, "finishCategory": "top10", "madeCut": true },
+      "tommy-fleetwood": { "golferId": "tommy-fleetwood", "finishPosition": 33, "finishCategory": "made_cut", "madeCut": true },
+      "justin-rose": { "golferId": "justin-rose", "finishPosition": 3, "finishCategory": "top5", "madeCut": true },
+      "shane-lowry": { "golferId": "shane-lowry", "finishPosition": 30, "finishCategory": "made_cut", "madeCut": true },
+      "tyrrell-hatton": { "golferId": "tyrrell-hatton", "finishPosition": 3, "finishCategory": "top5", "madeCut": true },
+      "cameron-young": { "golferId": "cameron-young", "finishPosition": 3, "finishCategory": "top5", "madeCut": true },
+      "wyndham-clark": { "golferId": "wyndham-clark", "finishPosition": 21, "finishCategory": "made_cut", "madeCut": true },
+      "kristoffer-reitan": { "golferId": "kristoffer-reitan", "finishPosition": 41, "finishCategory": "made_cut", "madeCut": true },
+      "haotong-li": { "golferId": "haotong-li", "finishPosition": 38, "finishCategory": "made_cut", "madeCut": true },
+      "jason-day": { "golferId": "jason-day", "finishPosition": 12, "finishCategory": "made_cut", "madeCut": true },
+      "chris-gotterup": { "golferId": "chris-gotterup", "finishPosition": 24, "finishCategory": "made_cut", "madeCut": true },
+      "brooks-koepka": { "golferId": "brooks-koepka", "finishPosition": 12, "finishCategory": "made_cut", "madeCut": true },
+      "ben-griffin": { "golferId": "ben-griffin", "finishPosition": 33, "finishCategory": "made_cut", "madeCut": true },
+      "jake-knapp": { "golferId": "jake-knapp", "finishPosition": 11, "finishCategory": "made_cut", "madeCut": true },
+      "max-homa": { "golferId": "max-homa", "finishPosition": 9, "finishCategory": "top10", "madeCut": true },
+      "hideki-matsuyama": { "golferId": "hideki-matsuyama", "finishPosition": 12, "finishCategory": "made_cut", "madeCut": true },
+      "xander-schauffele": { "golferId": "xander-schauffele", "finishPosition": 9, "finishCategory": "top10", "madeCut": true },
+      "matt-fitzpatrick": { "golferId": "matt-fitzpatrick", "finishPosition": 18, "finishCategory": "made_cut", "madeCut": true },
+      "collin-morikawa": { "golferId": "collin-morikawa", "finishPosition": 7, "finishCategory": "top10", "madeCut": true },
+      "michael-brennan": { "golferId": "michael-brennan", "finishPosition": 24, "finishCategory": "made_cut", "madeCut": true },
+      "nick-taylor": { "golferId": "nick-taylor", "finishPosition": 41, "finishCategory": "made_cut", "madeCut": true },
+      "patrick-cantlay": { "golferId": "patrick-cantlay", "finishPosition": 12, "finishCategory": "made_cut", "madeCut": true },
+      "ludvig-aberg": { "golferId": "ludvig-aberg", "finishPosition": 21, "finishCategory": "made_cut", "madeCut": true },
+      "harris-english": { "golferId": "harris-english", "finishPosition": 30, "finishCategory": "made_cut", "madeCut": true },
+      "dustin-johnson": { "golferId": "dustin-johnson", "finishPosition": 33, "finishCategory": "made_cut", "madeCut": true },
+      "russell-henley": { "golferId": "russell-henley", "finishPosition": 3, "finishCategory": "top5", "madeCut": true },
+      "ryan-gerard": { "golferId": "ryan-gerard", "finishPosition": 38, "finishCategory": "made_cut", "madeCut": true },
+      "brian-campbell": { "golferId": "brian-campbell", "finishPosition": 24, "finishCategory": "made_cut", "madeCut": true },
+      "scottie-scheffler": { "golferId": "scottie-scheffler", "finishPosition": 2, "finishCategory": "top5", "madeCut": true },
+      "sungjae-im": { "golferId": "sungjae-im", "finishPosition": 46, "finishCategory": "made_cut", "madeCut": true },
+      "marco-penge": { "golferId": "marco-penge", "finishPosition": 49, "finishCategory": "made_cut", "madeCut": true },
+      "sepp-straka": { "golferId": "sepp-straka", "finishPosition": 41, "finishCategory": "made_cut", "madeCut": true },
+      "jordan-spieth": { "golferId": "jordan-spieth", "finishPosition": 12, "finishCategory": "made_cut", "madeCut": true },
+      "matt-mccarty": { "golferId": "matt-mccarty", "finishPosition": 24, "finishCategory": "made_cut", "madeCut": true },
+      "aaron-rai": { "golferId": "aaron-rai", "finishPosition": 48, "finishCategory": "made_cut", "madeCut": true },
+      "jacob-bridgeman": { "golferId": "jacob-bridgeman", "finishPosition": 41, "finishCategory": "made_cut", "madeCut": true },
+      "viktor-hovland": { "golferId": "viktor-hovland", "finishPosition": 18, "finishCategory": "made_cut", "madeCut": true },
+      "sam-stevens": { "golferId": "sam-stevens", "finishPosition": 24, "finishCategory": "made_cut", "madeCut": true },
+      "adam-scott": { "golferId": "adam-scott", "finishPosition": 24, "finishCategory": "made_cut", "madeCut": true },
+      "justin-thomas": { "golferId": "justin-thomas", "finishPosition": 41, "finishCategory": "made_cut", "madeCut": true },
+      "keegan-bradley": { "golferId": "keegan-bradley", "finishPosition": 21, "finishCategory": "made_cut", "madeCut": true },
+      "gary-woodland": { "golferId": "gary-woodland", "finishPosition": 33, "finishCategory": "made_cut", "madeCut": true },
+      "maverick-mcnealy": { "golferId": "maverick-mcnealy", "finishPosition": 18, "finishCategory": "made_cut", "madeCut": true },
+      "sergio-garcia": { "golferId": "sergio-garcia", "finishPosition": 52, "finishCategory": "made_cut", "madeCut": true },
+      "brian-harman": { "golferId": "brian-harman", "finishPosition": 33, "finishCategory": "made_cut", "madeCut": true },
+      "jon-rahm": { "golferId": "jon-rahm", "finishPosition": 38, "finishCategory": "made_cut", "madeCut": true },
+      "rasmus-hojgaard": { "golferId": "rasmus-hojgaard", "finishPosition": 53, "finishCategory": "made_cut", "madeCut": true },
+      "alex-noren": { "golferId": "alex-noren", "finishPosition": 30, "finishCategory": "made_cut", "madeCut": true },
+      "corey-conners": { "golferId": "corey-conners", "finishPosition": 49, "finishCategory": "made_cut", "madeCut": true },
+      "si-woo-kim": { "golferId": "si-woo-kim", "finishPosition": 47, "finishCategory": "made_cut", "madeCut": true },
+      "charl-schwartzel": { "golferId": "charl-schwartzel", "finishPosition": 54, "finishCategory": "made_cut", "madeCut": true },
+      "kurt-kitayama": { "golferId": "kurt-kitayama", "finishPosition": 51, "finishCategory": "made_cut", "madeCut": true },
+      "fifa-laopakdee": {
+        "golferId": "fifa-laopakdee",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "ethan-fang": {
+        "golferId": "ethan-fang",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "jose-maria-olazabal": {
+        "golferId": "jose-maria-olazabal",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "brandon-holtz": {
+        "golferId": "brandon-holtz",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "mateo-pulcini": {
+        "golferId": "mateo-pulcini",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "mason-howell": {
+        "golferId": "mason-howell",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "jackson-herrington": {
+        "golferId": "jackson-herrington",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "vijay-singh": {
+        "golferId": "vijay-singh",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "naoyuki-kataoka": {
+        "golferId": "naoyuki-kataoka",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "angel-cabrera": {
+        "golferId": "angel-cabrera",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "danny-willett": {
+        "golferId": "danny-willett",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "mike-weir": {
+        "golferId": "mike-weir",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "fred-couples": {
+        "golferId": "fred-couples",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "bubba-watson": {
+        "golferId": "bubba-watson",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "sami-valimaki": {
+        "golferId": "sami-valimaki",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "zach-johnson": {
+        "golferId": "zach-johnson",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "rasmus-neergaard-petersen": {
+        "golferId": "rasmus-neergaard-petersen",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "john-keefer": {
+        "golferId": "john-keefer",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "davis-riley": {
+        "golferId": "davis-riley",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "carlos-ortiz": {
+        "golferId": "carlos-ortiz",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "nicolas-echavarria": {
+        "golferId": "nicolas-echavarria",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "michael-kim": {
+        "golferId": "michael-kim",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "max-greyserman": {
+        "golferId": "max-greyserman",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "tom-mckibbin": {
+        "golferId": "tom-mckibbin",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "andrew-novak": {
+        "golferId": "andrew-novak",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "akshay-bhatia": {
+        "golferId": "akshay-bhatia",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "jj-spaun": {
+        "golferId": "jj-spaun",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "cameron-smith": {
+        "golferId": "cameron-smith",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "daniel-berger": {
+        "golferId": "daniel-berger",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "harry-hall": {
+        "golferId": "harry-hall",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "aldrich-potgieter": {
+        "golferId": "aldrich-potgieter",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "ryan-fox": {
+        "golferId": "ryan-fox",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "casey-jarvis": {
+        "golferId": "casey-jarvis",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "nicolai-hojgaard": {
+        "golferId": "nicolai-hojgaard",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "robert-macintyre": {
+        "golferId": "robert-macintyre",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "min-woo-lee": {
+        "golferId": "min-woo-lee",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      },
+      "bryson-dechambeau": {
+        "golferId": "bryson-dechambeau",
+        "finishPosition": null,
+        "finishCategory": "missed_cut",
+        "madeCut": false
+      }
+    },
+    "propBetOutcomes": {
+      "q1": true,
+      "q2": false,
+      "q3": true,
+      "q4": false,
+      "q5": true
+    },
+    "longshotBonusWinnerId": "brian-campbell"
+  }
+}
